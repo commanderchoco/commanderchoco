@@ -1,4 +1,4 @@
-## Hi there 👋
+## About
 
 <!--
 **commanderchoco/commanderchoco** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,5 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+Software engineering student Specializing in full-stack web development. I learned and am practicing with JavaScript, Python, C#, and some C. I have experience working with PostgreSQL and AWS. I'm currently working on a vertical shooter game in my spare time. 
