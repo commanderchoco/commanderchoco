@@ -16,3 +16,8 @@ Here are some ideas to get you started:
 -->
 
 Software engineering student Specializing in full-stack web development. I learned and am practicing with JavaScript, Python, C#, and some C. I have experience working with PostgreSQL and AWS. I'm currently working on a vertical shooter game in my spare time. 
+
+
+### Resume
+
+https://docs.google.com/document/d/1JnB36Gc09mozh57C_dg6_uwxqEoSzh4NIGG9-Ei3Ojg/edit?usp=sharing
